@@ -1,0 +1,18 @@
+# Runtime uploaded user files (preserve folder structure and security rules)
+uploads/complaint-evidence/*
+!uploads/complaint-evidence/.gitkeep
+uploads/completion-evidence/*
+!uploads/completion-evidence/.gitkeep
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+
+# Local environment & logs
+.env
+*.log
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
